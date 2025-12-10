@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, intial-scale=1.0" />
+    <title>E-Commerce Static</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="header-nav">
+      <div class="brand-group">
+        <h1 class="brand-name">Fumart</h1>
+        <p class="brand-tag">for seller</p>
+      </div>
+      <a href="/account" class="account-link">
+        <img src="aset/ic-user.png" alt="Account" class="account-picture" />
+      </a>
+    </header>
+    <div class="sidebar">
+      <ul>
+        <li>
+          <a href="dashboard.html">
+            <img src="aset/ic-dashboard.png" class="menu-icon" />Dashboard</a
+          >
+        </li>
+        <li>
+          <a href="index.html" class="active">
+            <img src="aset/ic-product.png" class="menu-icon" /> Products</a
+          >
+        </li>
+        <li>
+          <a href="orders.html"
+            ><img src="aset/ic-orders.png" class="menu-icon" /> Orders</a
+          >
+        </li>
+        <li>
+          <a href="settings.html"
+            ><img src="aset/ic-setting.png" class="menu-icon" />Settings</a
+          >
+        </li>
+      </ul>
+      <div class="bottom-menu">
+        <a href="#"><img src="aset/ic-help.png" class="menu-icon" />Help</a>
+        <a href="#"
+          ><img src="aset/ic-feedback.png" class="menu-icon" />Feedback</a
+        >
+      </div>
+    </div>
+
+    <div class="main-content">
+      <nav>
+        <h2>Products</h2>
+        <button onclick="location.href='add.html'">+ Add Product</button>
+      </nav>
+      <section class="product-container" id="productList"></section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

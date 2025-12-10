@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Edit Product</title>
+    <link rel="stylesheet" href="edit.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header-nav">
+      <div class="brand-group">
+        <h1 class="brand-name">Fumart</h1>
+        <p class="brand-tag">for seller</p>
+      </div>
+      <a href="/account" class="account-link">
+        <img src="aset/ic-user.png" alt="Account" class="account-picture" />
+      </a>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <ul>
+        <li>
+          <a href="dashboard.html"
+            ><img src="aset/ic-dashboard.png" class="menu-icon" />Dashboard</a
+          >
+        </li>
+        <li>
+          <a href="index.html" class="active"
+            ><img src="aset/ic-product.png" class="menu-icon" /> Products</a
+          >
+        </li>
+        <li>
+          <a href="orders.html"
+            ><img src="aset/ic-orders.png" class="menu-icon" /> Orders</a
+          >
+        </li>
+        <li>
+          <a href="settings.html"
+            ><img src="aset/ic-setting.png" class="menu-icon" />Settings</a
+          >
+        </li>
+      </ul>
+      <div class="bottom-menu">
+        <a href="#"><img src="aset/ic-help.png" class="menu-icon" />Help</a>
+        <a href="#"
+          ><img src="aset/ic-feedback.png" class="menu-icon" />Feedback</a
+        >
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <div class="form-card">
+        <h2>Edit Product</h2>
+
+        <input type="hidden" id="editId" />
+
+        <label>Name</label>
+        <input id="editName" />
+
+        <label>Category</label>
+        <input id="editCategory" />
+
+        <label>Price</label>
+        <input id="editPrice" type="number" />
+
+        <label>Description</label>
+        <textarea id="editDesc"></textarea>
+
+        <input id="editImage" type="file" accept="image/*" />
+
+        <button onclick="updateProduct()">Update</button>
+        <button class="back" onclick="location.href='index.html'">
+          Cancel
+        </button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
